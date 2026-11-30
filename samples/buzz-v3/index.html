@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0E0C0B">
+<title>Buzz · Unofficial concept</title>
+<meta name="description" content="Unofficial concept by Creativity. Example items and prices, not confirmed by the business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600&family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="img/razor-900.webp" media="(max-width: 899px)">
+<link rel="preload" as="image" href="img/hero-1600.webp" media="(min-width: 900px)">
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<!-- Concept label: both languages, always visible, repeated in the footer -->
+<div class="concept" role="note">
+  <p lang="en" dir="ltr">Unofficial concept by Creativity. Example items and prices, not confirmed by the business.</p>
+  <span class="concept-dot" aria-hidden="true">·</span>
+  <p lang="ar" dir="rtl">تصميم توضيحي غير رسمي من <bdi>Creativity</bdi>. الخدمات والأسعار أمثلة، ولم يؤكدها المحل.</p>
+</div>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a class="wordmark" href="#top"><span lang="en">BUZZ</span></a>
+    <div class="header-end">
+      <a class="btn btn-ghost btn-sm only-desk" href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener">
+        <span class="t-ar">واتساب</span><span class="t-en">WhatsApp</span>
+      </a>
+      <button class="lang" type="button" id="langToggle">
+        <span class="t-ar" lang="en">EN<span class="sr"> English</span></span><span class="t-en" lang="ar">ع<span class="sr"> العربية</span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. Opening section -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <picture>
+      <source media="(min-width: 900px)" srcset="img/hero-1600.webp 1600w, img/hero-800.webp 800w" sizes="100vw">
+      <img class="hero-img" src="img/razor-900.webp" alt="" width="900" height="1348" fetchpriority="high">
+    </picture>
+    <span class="cap cap-top"><span>Stock photo</span> · <span lang="ar">صورة توضيحية</span></span>
+    <div class="wrap hero-in">
+      <p class="eyebrow-hero"><span class="t-ar">حلاق · الدقي</span><span class="t-en">Barber · Dokki</span></p>
+      <h1 id="heroTitle" class="h1"><span lang="en">Buzz</span></h1>
+      <p class="hero-line">
+        <span class="t-ar">مفتوح ٢٤ ساعة · داخل نادي الصيد، شارع مكة، بوابة ٥</span>
+        <span class="t-en">Open 24 hours · Inside Shooting Club Dokki, Mecca St, Gate 5</span>
+      </p>
+      <div class="ctas" id="heroCtas">
+        <!-- [WhatsApp number] placeholder: replace 20XXXXXXXXXX everywhere once confirmed -->
+        <a class="btn btn-primary" href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>
+          <span class="t-ar">احجز على واتساب</span><span class="t-en">Book on WhatsApp</span>
+        </a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/place/?q=place_id:ChIJRwo1NwBBWBQRTva2UyiKfI0" target="_blank" rel="noopener">
+          <span class="t-ar">الاتجاهات</span><span class="t-en">Directions</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Services and prices (examples) -->
+  <section class="section" id="services" aria-labelledby="servicesTitle">
+    <div class="wrap services">
+      <div class="services-side">
+        <p class="eyebrow rv"><span class="t-ar">الخدمات</span><span class="t-en">Services</span></p>
+        <h2 id="servicesTitle" class="h2 rv"><span class="t-ar">القائمة والأسعار</span><span class="t-en">The menu</span></h2>
+        <p class="tag rv"><span class="t-ar">أسعار توضيحية</span><span class="t-en">Example prices</span></p>
+        <figure class="ph services-ph rv">
+          <img src="img/tools-1200.webp" alt="" width="1200" height="800" loading="lazy">
+          <figcaption><span>Stock photo</span> · <span lang="ar">صورة توضيحية</span></figcaption>
+        </figure>
+      </div>
+      <ul class="ledger">
+        <li class="row rv"><div><h3 class="h3"><span class="t-ar">قص شعر</span><span class="t-en">Haircut</span></h3><p class="desc"><span class="t-ar">قصة كلاسيك أو حديثة مع تشطيب بالموس.</span><span class="t-en">Classic or modern cut, finished with a razor line.</span></p></div><p class="price"><span class="ex"><span class="t-ar">مثال</span><span class="t-en">Example</span></span><span class="t-ar">١٥٠ ج.م</span><span class="t-en">EGP 150</span></p></li>
+        <li class="row rv"><div><h3 class="h3"><span class="t-ar">تهذيب الدقن</span><span class="t-en">Beard shape</span></h3><p class="desc"><span class="t-ar">تحديد وتهذيب بالموس والمكنة.</span><span class="t-en">Lined and shaped with razor and clippers.</span></p></div><p class="price"><span class="ex"><span class="t-ar">مثال</span><span class="t-en">Example</span></span><span class="t-ar">١٠٠ ج.م</span><span class="t-en">EGP 100</span></p></li>
+        <li class="row rv"><div><h3 class="h3"><span class="t-ar">شعر ودقن</span><span class="t-en">Cut &amp; beard</span></h3><p class="desc"><span class="t-ar">القصة وتهذيب الدقن في جلسة واحدة.</span><span class="t-en">Haircut and beard shape in one sitting.</span></p></div><p class="price"><span class="ex"><span class="t-ar">مثال</span><span class="t-en">Example</span></span><span class="t-ar">٢٢٠ ج.م</span><span class="t-en">EGP 220</span></p></li>
+        <li class="row rv"><div><h3 class="h3"><span class="t-ar">حلاقة بالفوطة السخنة</span><span class="t-en">Hot towel shave</span></h3><p class="desc"><span class="t-ar">حلاقة كاملة بالموس مع فوطة سخنة.</span><span class="t-en">Full straight-razor shave with a hot towel.</span></p></div><p class="price"><span class="ex"><span class="t-ar">مثال</span><span class="t-en">Example</span></span><span class="t-ar">١٢٠ ج.م</span><span class="t-en">EGP 120</span></p></li>
+        <li class="row rv"><div><h3 class="h3"><span class="t-ar">قص شعر أطفال</span><span class="t-en">Kids cut</span></h3><p class="desc"><span class="t-ar">للأطفال لحد ١٢ سنة.</span><span class="t-en">For children up to 12.</span></p></div><p class="price"><span class="ex"><span class="t-ar">مثال</span><span class="t-en">Example</span></span><span class="t-ar">١٠٠ ج.م</span><span class="t-en">EGP 100</span></p></li>
+        <li class="row rv"><div><h3 class="h3"><span class="t-ar">غسيل وتصفيف</span><span class="t-en">Wash &amp; style</span></h3><p class="desc"><span class="t-ar">غسيل وسشوار وتصفيف.</span><span class="t-en">Wash, blow-dry and styling.</span></p></div><p class="price"><span class="ex"><span class="t-ar">مثال</span><span class="t-en">Example</span></span><span class="t-ar">٨٠ ج.م</span><span class="t-en">EGP 80</span></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. Photo gallery (licensed stock, not the shop's own photos) -->
+  <section class="section section-tight" id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <p class="eyebrow rv"><span class="t-ar">المعرض</span><span class="t-en">Gallery</span></p>
+      <h2 id="galleryTitle" class="h2 rv"><span class="t-ar">الصنعة في التفاصيل</span><span class="t-en">The craft, up close</span></h2>
+      <div class="gallery">
+        <figure class="ph g1 rv"><img src="img/scissors-900.webp" alt="" width="900" height="1125" loading="lazy"><figcaption><span>Stock photo</span> · <span lang="ar">صورة توضيحية</span></figcaption></figure>
+        <figure class="ph g2 rv"><img src="img/shears-900.webp" alt="" width="900" height="1350" loading="lazy"><figcaption><span>Stock photo</span> · <span lang="ar">صورة توضيحية</span></figcaption></figure>
+        <figure class="ph g3 rv"><img src="img/chair-900.webp" alt="" width="900" height="1125" loading="lazy"><figcaption><span>Stock photo</span> · <span lang="ar">صورة توضيحية</span></figcaption></figure>
+        <figure class="ph g4 rv"><img src="img/shave-1200.webp" alt="" width="1200" height="800" loading="lazy"><figcaption><span>Stock photo</span> · <span lang="ar">صورة توضيحية</span></figcaption></figure>
+      </div>
+      <p class="note rv"><span class="t-ar">صور توضيحية فقط. الموقع الحقيقي هيستخدم صور المحل نفسه.</span><span class="t-en">Illustrative stock photos. The real site would use the shop's own photos.</span></p>
+    </div>
+  </section>
+
+  <!-- 4. Opening hours -->
+  <section class="section hours" id="hours" aria-labelledby="hoursTitle">
+    <div class="wrap">
+      <p class="eyebrow rv" id="hoursTitle"><span class="t-ar">مواعيد العمل</span><span class="t-en">Opening hours</span></p>
+      <p class="hours-big rv"><span class="t-ar">٢٤ ساعة</span><span class="t-en">24/7</span></p>
+      <p class="hours-sub rv"><span class="t-ar">كل يوم، ليلاً ونهاراً</span><span class="t-en">Every day, day and night</span></p>
+    </div>
+  </section>
+
+  <!-- 5. Google map -->
+  <section class="section" id="map" aria-labelledby="mapTitle">
+    <div class="wrap map">
+      <div class="map-text">
+        <p class="eyebrow rv"><span class="t-ar">العنوان</span><span class="t-en">Location</span></p>
+        <h2 id="mapTitle" class="h2 rv"><span class="t-ar">نادي الصيد، الدقي</span><span class="t-en">Shooting Club, Dokki</span></h2>
+        <p class="addr rv"><span class="t-ar">شارع مكة، بوابة ٥، الدقي، الجيزة</span><span class="t-en">Mecca St, Gate 5, Dokki, Giza</span></p>
+        <a class="btn btn-ghost rv" href="https://www.google.com/maps/place/?q=place_id:ChIJRwo1NwBBWBQRTva2UyiKfI0" target="_blank" rel="noopener">
+          <span class="t-ar">افتح في خرائط جوجل</span><span class="t-en">Open in Google Maps</span>
+        </a>
+      </div>
+      <div class="map-frame rv">
+        <iframe title="Map: Shooting Club Dokki" src="https://maps.google.com/maps?q=Shooting%20Club%20Dokki%2C%20Mecca%20St%2C%20Giza&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. WhatsApp -->
+  <section class="link-row-sec" aria-label="WhatsApp">
+    <a class="link-row" href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener">
+      <span class="wrap link-row-in">
+        <span>
+          <span class="eyebrow"><span class="t-ar">احجز على واتساب</span><span class="t-en">Book on WhatsApp</span></span>
+          <span class="link-val" dir="ltr">[WhatsApp number]</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </span>
+    </a>
+  </section>
+
+  <!-- 7. Instagram -->
+  <section class="link-row-sec" aria-label="Instagram">
+    <!-- [Instagram link] placeholder: replace with the shop's confirmed profile -->
+    <a class="link-row" href="https://www.instagram.com/" target="_blank" rel="noopener">
+      <span class="wrap link-row-in">
+        <span>
+          <span class="eyebrow"><span class="t-ar">تابعنا على إنستجرام</span><span class="t-en">Follow on Instagram</span></span>
+          <span class="link-val" dir="ltr">@[Instagram handle]</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </span>
+    </a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="wordmark wordmark-foot"><span lang="en">BUZZ</span></p>
+    <div class="concept-foot" role="note">
+      <p lang="en" dir="ltr">Unofficial concept by Creativity. Example items and prices, not confirmed by the business.</p>
+      <p lang="ar" dir="rtl">تصميم توضيحي غير رسمي من <bdi>Creativity</bdi>. الخدمات والأسعار أمثلة، ولم يؤكدها المحل.</p>
+      <p class="credit" lang="en" dir="ltr">Photos: Unsplash (stock, Unsplash License). Not photos of Buzz.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile sticky booking bar, shown after the hero -->
+<div class="bar is-hidden" id="bar">
+  <a class="btn btn-primary btn-block" href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>
+    <span class="t-ar">احجز على واتساب</span><span class="t-en">Book on WhatsApp</span>
+  </a>
+</div>
+
+</body>
+</html>
