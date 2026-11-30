@@ -5,7 +5,7 @@ Status: private sample for a lead. Not a client, not approved by the business. D
 - One mobile-first page, Arabic (default) and English, switch at the top right.
 - Sections in package order: opening section, services and prices, photo gallery, opening hours, Google map, WhatsApp, Instagram.
 - Concept label in English and Arabic at the top and in the footer.
-- `noindex` set three ways: meta tag, `X-Robots-Tag` header in `netlify.toml`.
+- `noindex` set two ways: meta tag and `X-Robots-Tag` header in `netlify.toml`.
 - No backend. Static files only, ready for a free Netlify deploy (publish this folder).
 
 ## Placeholders to replace before any real use
