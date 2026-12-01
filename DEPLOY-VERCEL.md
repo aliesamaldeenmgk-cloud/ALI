@@ -38,3 +38,4 @@ Only after written approval and full payment (see PROJECT-INSTRUCTIONS.md):
 | Vercel project | Root Directory | Preview of |
 | :-- | :-- | :-- |
 | `ali` | `samples/buzz-v3` | Buzz barber sample v3 (unofficial concept), clean preview name `buzz-barber-concept.vercel.app` |
+| `sokar-concept` | `samples/sokar-concept` | Sokar Barbershop, Maadi (unofficial cinematic concept), branch `claude/project-thread-ggo324`, clean preview name `sokar-barber-concept.vercel.app` |
