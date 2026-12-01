@@ -6,7 +6,7 @@ Vercel is Creativity's deploy platform (owner decision, 2026-12-01). It replaces
 
 - **One Vercel project per site.** Each project points at this GitHub repo, with its *Root Directory* set to the site's folder (for example `samples/buzz-v3`). Framework preset: **Other**. No build command. Output directory: leave empty.
 - **Samples stay private.** Every sample folder has a `vercel.json` that:
-  - turns off automatic deploys from `main` (`git.deploymentEnabled.main = false`), so a sample never goes live at a public production address by accident;
+  - turns off automatic deploys from `main` and from the repo's current default branch `claude/project-thread-q1cgfv` (`git.deploymentEnabled`), so a sample never goes live at a public production address by accident;
   - sends `X-Robots-Tag: noindex` on every page, on top of the `noindex` meta tag, so search engines never list it.
 - **Previews come from branches.** Every push to a branch other than `main` makes a *preview* deployment. On the free plan, previews are protected by Vercel login (Settings → Deployment Protection → "Standard Protection"). Only Ali can open them.
 - **Showing a sample to a lead.** Open the preview deployment in Vercel, press **Share**, and copy the share link. That link opens the preview without a Vercel login. Only send it after Ali approves the message. The page itself says "Unofficial concept".
