@@ -31,3 +31,9 @@ Only after written approval and full payment (see PROJECT-INSTRUCTIONS.md):
 1. Copy the sample into its own client folder (for example `sites/<client>/`), replace placeholders with real, approved facts, and remove the "Unofficial concept" label and the `noindex` tags.
 2. Its `vercel.json` must not turn off `main`, so merging to `main` makes the public production site.
 3. If the client wants their own domain, they buy it and pay the domain company directly; then add it in Vercel under **Settings → Domains**.
+
+## Current projects
+
+| Vercel project | Root Directory | Preview of |
+| :-- | :-- | :-- |
+| `ali` | `samples/buzz-v3` | Buzz barber sample v3 (unofficial concept) |
