@@ -16,13 +16,14 @@ Vercel is Creativity's deploy platform (owner decision, 2026-12-01). It replaces
 1. Go to vercel.com and choose **Sign Up** → **Continue with GitHub**, using the `aliesamaldeenmgk-cloud` GitHub account. Pick the free Hobby plan.
 2. When Vercel asks, install the Vercel GitHub app and give it access to the **ALI** repository only.
 
-## Adding a site (once per site)
+## Adding a site (once per site) — the flow that worked for Buzz v3
 
-1. In Vercel: **Add New… → Project → Import** the `ALI` repository.
-2. **Root Directory → Edit →** choose the site folder (for example `samples/buzz-v3`).
-3. Framework preset: **Other**. Leave build settings empty. Press **Deploy**.
-   - If the folder is not on `main` yet, this first deploy fails. That is fine and expected: nothing goes public.
-4. Previews then appear on the project's **Deployments** tab for each branch that changes that folder.
+1. Go to **https://vercel.com/new**. If no repos are listed, click **GitHub**, choose **Only select repositories → ALI**, and install.
+2. Click **Import** next to **ALI**, then **Deploy**. Vercel says "Deployed to Production" with a "page doesn't exist" preview. That is fine: nothing private is shown.
+3. **Continue to Project → Settings → Build and Deployment → Root Directory** = the site folder (for example `samples/buzz-v3`) → **Save**.
+4. Claude pushes a change to the site's branch. Vercel builds a private preview (needs Ali's Vercel login).
+5. Clean name without "claude": **Settings → Domains → Add Existing** → e.g. `buzz-barber-concept.vercel.app`. Then **⋯ → Edit**, change **Production** to **Preview**, pick the site's branch, **Save**.
+6. Open the clean link to check. To show a lead: open the deployment, **Share**, copy the link, and send only after Ali approves the message.
 
 ## When a client approves and pays
 
@@ -36,4 +37,4 @@ Only after written approval and full payment (see PROJECT-INSTRUCTIONS.md):
 
 | Vercel project | Root Directory | Preview of |
 | :-- | :-- | :-- |
-| `ali` | `samples/buzz-v3` | Buzz barber sample v3 (unofficial concept) |
+| `ali` | `samples/buzz-v3` | Buzz barber sample v3 (unofficial concept), clean preview name `buzz-barber-concept.vercel.app` |
