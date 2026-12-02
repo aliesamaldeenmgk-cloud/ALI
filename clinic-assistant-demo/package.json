@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Live demo of an AI assistant for clinics (fictional Brightside Dental).",
   "scripts": {
-    "dev": "node server.js",
+    "dev": "node scripts/dev-server.js",
     "test": "node --test tests/*.test.js"
   },
   "engines": { "node": ">=20" },
