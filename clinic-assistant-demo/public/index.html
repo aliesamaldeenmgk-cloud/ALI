@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Clinic Assistant: Live Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="banner" role="note">Fictional demo. <span class="clinic-name">Brightside Dental</span> is not a real clinic, prices are samples, and no real messages are sent.</div>
+
+<header class="hero">
+  <div class="hero-text">
+    <p class="eyebrow"><span class="dot" id="modeDot"></span><span id="modeLabel">Connecting…</span></p>
+    <h1>Your clinic's best receptionist.<br><span class="accent-text">Awake 24/7, fluent in Egyptian Arabic.</span></h1>
+    <p class="lede">Message the clinic as a patient, in Arabic, Franco or English. It answers, books real appointments, and hands anything medical to a human. Watch the clinic's side fill in on the right.</p>
+  </div>
+  <button class="ghost" id="openSettings" type="button" aria-haspopup="dialog">Clinic settings</button>
+</header>
+
+<main class="layout">
+  <section class="phone-col" aria-label="Patient chat">
+    <div class="phone">
+      <div class="screen">
+        <div class="chat-head">
+          <div class="avatar" aria-hidden="true" id="avatar">B</div>
+          <div class="who">
+            <strong class="clinic-name">Brightside Dental</strong>
+            <small id="status">online · replies instantly</small>
+          </div>
+          <span class="verified" title="Business account" aria-hidden="true">✓</span>
+        </div>
+        <div class="msgs" id="msgs" aria-live="polite" aria-relevant="additions"></div>
+        <form class="compose" id="compose" autocomplete="off">
+          <label for="text" class="sr-only">Message</label>
+          <input id="text" dir="auto" maxlength="600" placeholder="Message… / اكتب رسالة…">
+          <button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg></button>
+        </form>
+      </div>
+    </div>
+    <p class="hint">Try: <button class="link" data-say="عايز أحجز كشف وتنظيف يوم الخميس بالليل">عايز أحجز كشف يوم الخميس</button> · <button class="link" data-say="Hi, how much is teeth whitening?">How much is whitening?</button> · <button class="link" data-say="ana 3andi wag3 fe darsi mn embare7, a5od eh?">3andi wag3 fe darsi</button></p>
+  </section>
+
+  <section class="side">
+    <div class="panel">
+      <div class="panel-head"><h2>Try a moment that matters</h2><button class="link" id="reset" type="button">Reset demo</button></div>
+      <div class="scenarios">
+        <button class="scenario" data-say="مساء الخير، بكام تبييض الأسنان؟" data-sys="11:04 pm · clinic closed"><b>Price question at 11 pm</b><span>Arabic, after hours</span></button>
+        <button class="scenario" data-say="I need a check-up and cleaning, any time Sunday evening?"><b>Book a check-up</b><span>Real slots, real booking</span></button>
+        <button class="scenario" data-missed="1"><b>Missed call</b><span>Text-back in seconds</span></button>
+        <button class="scenario" data-say="ممكن أغير ميعادي لأي يوم تاني الأسبوع ده؟"><b>Reschedule</b><span>Book first, then try this</span></button>
+        <button class="scenario" data-say="وشي وارم جامد من امبارح وسخن، أعمل إيه؟"><b>"My face is swelling"</b><span>Emergency: safe reply, staff alerted</span></button>
+        <button class="scenario" data-say="Is whitening safe for me? I'm pregnant"><b>Medical question</b><span>No advice, human takes over</span></button>
+      </div>
+    </div>
+
+    <div class="panel voice" id="voicePanel">
+      <div class="panel-head"><h2>Call the clinic</h2><span class="pill" id="voicePill">Voice</span></div>
+      <p id="voiceText">The same assistant answers the phone in a natural Egyptian Arabic voice and books into the same calendar.</p>
+      <div id="voiceSlot"></div>
+    </div>
+
+    <div class="panel">
+      <h2>What the clinic gets</h2>
+      <div class="stats">
+        <div class="stat"><b id="sLeads">0</b><span>New leads</span></div>
+        <div class="stat"><b id="sBook">0</b><span>Booked</span></div>
+        <div class="stat"><b id="sStaff">0</b><span>Sent to staff</span></div>
+        <div class="stat"><b id="sTime">0</b><span>Staff minutes saved</span></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Clinic calendar</h2>
+      <ul class="calendar" id="calendar"><li class="empty">No bookings yet. Book something in the chat.</li></ul>
+    </div>
+
+    <div class="panel">
+      <h2>Behind the scenes</h2>
+      <ul class="log" id="log"><li class="empty">Every action the assistant takes appears here.</li></ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Built on Claude with a separate medical-safety check on every message. A real setup connects to the clinic's WhatsApp Business number, Instagram, website chat and phone line, and to its own calendar. Staff can take over any conversation at any time.</p>
+</footer>
+
+<dialog id="settings" aria-labelledby="settingsTitle">
+  <form method="dialog" id="settingsForm">
+    <h2 id="settingsTitle">Clinic settings</h2>
+    <p class="muted">Change these before a meeting so the owner sees their own clinic. Saved in this browser only.</p>
+    <label>Clinic name <input name="name" maxlength="80" required></label>
+    <label>Arabic name <input name="nameAr" maxlength="80" dir="rtl"></label>
+    <label>Address <input name="address" maxlength="160"></label>
+    <label>Brand colour <input name="color" type="color"></label>
+    <fieldset>
+      <legend>Services and sample prices</legend>
+      <div id="svcRows"></div>
+    </fieldset>
+    <div class="dialog-actions">
+      <button type="button" class="ghost" id="restoreDefaults">Restore Brightside Dental</button>
+      <button value="cancel" class="ghost">Cancel</button>
+      <button value="save" class="primary" id="saveSettings">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/app.js" type="module"></script>
+</body>
+</html>
