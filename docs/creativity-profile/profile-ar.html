@@ -1,0 +1,78 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>Creativity — الملف التعريفي</title><style>@font-face{font-family:"Plex Arabic";src:url(fonts/ibm-plex-sans-arabic-arabic-300-normal.woff2);font-weight:300}
+@font-face{font-family:"Plex Arabic";src:url(fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2);font-weight:500}
+@font-face{font-family:"Plex Arabic";src:url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:"Plex Latin";src:url(fonts/ibm-plex-sans-arabic-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:"Plex Latin";src:url(fonts/ibm-plex-sans-arabic-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:"Plex Latin";src:url(fonts/ibm-plex-sans-arabic-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-600-normal.woff2);font-weight:600}
+@page{size:A4;margin:0}
+:root{--night:#0d1b1d;--ink:#152022;--muted:#56605d;--ochre:#e09a4f;--ochre-d:#97500f;--sand:#efe6d3;--line:#dccfb4;--paper:#fbf8f1}
+*{box-sizing:border-box}
+html,body{margin:0;background:#888}
+body{font-family:"Plex Latin","Plex Arabic",sans-serif;font-weight:300;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html[lang=ar] body{font-family:"Plex Arabic","Plex Latin",sans-serif}
+.sheet{width:210mm;height:297mm;margin:0 auto;background:var(--paper);position:relative;overflow:hidden;display:flex;flex-direction:column}
+h1,h2{margin:0}
+p{margin:0}
+ul,ol{list-style:none;margin:0;padding:0}
+.num{font-family:"Fraunces",serif;direction:ltr;unicode-bidi:isolate;font-feature-settings:"lnum"}
+.top{background:var(--night);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:11mm 14mm 8mm}
+.brand{display:flex;gap:10px;align-items:center}
+.mark{width:34px;height:34px;border-radius:8px;background:var(--ochre);color:var(--night);display:grid;place-items:center;font-family:"Fraunces",serif;font-weight:600;font-size:22px}
+.brand b{display:block;font-family:"Fraunces",serif;font-weight:600;font-size:22px;line-height:1.1}
+.brand small{display:block;color:#c9bea6;font-size:11px;font-weight:500}
+.wa{text-align:end;font-size:10.5px;color:#c9bea6;line-height:1.4}
+.wa span{display:block}
+.wa b{font-size:16px;color:#fff;font-weight:600}
+.hero{background:var(--night);color:#fff;padding:2mm 14mm 9mm}
+.hero h1{font-size:25px;line-height:1.35;font-weight:700;max-width:165mm}
+html[lang=en] .hero h1{font-family:"Fraunces",serif;font-weight:600;font-size:27px;line-height:1.15;letter-spacing:-.01em}
+.hero h1{color:#fff}
+.hero p{margin-top:8px;font-size:11.5px;line-height:1.75;color:#e2d9c6;max-width:170mm}
+html[lang=en] .hero p{line-height:1.55}
+h2{font-size:14px;font-weight:700;color:var(--ochre-d);margin-bottom:8px}
+html[lang=en] h2{text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:9mm;padding:8mm 14mm 0}
+.probs li,.servs li{padding:6px 0;border-bottom:1px solid var(--line);font-size:10.5px;line-height:1.6}
+html[lang=en] .probs li,html[lang=en] .servs li{line-height:1.45}
+.probs strong,.servs strong{display:block;font-size:12px;font-weight:700;color:var(--ink)}
+.probs span,.servs span{color:var(--muted)}
+.servs li{border-inline-start:3px solid var(--ochre);padding-inline-start:9px;border-bottom:0;margin-bottom:5px;background:#f3ecdd}
+.how{padding:7mm 14mm 0}
+.how ol{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;border-top:2px solid var(--ink);padding-top:6px}
+.how li{font-size:10.5px;line-height:1.6;color:var(--muted)}
+.how .n{font-family:"Fraunces",serif;font-weight:300;font-size:26px;color:var(--ochre-d);line-height:1;display:block;margin-bottom:3px}
+.how strong{display:block;color:var(--ink);font-size:12px;font-weight:700}
+.work{margin:7mm 14mm 0;padding:5mm;background:var(--sand);border-radius:6px}
+.work-head{display:flex;justify-content:space-between;gap:8mm;align-items:baseline;margin-bottom:4mm}
+.work-head h2{margin:0;white-space:nowrap}
+.work-head p{font-size:10px;color:var(--muted)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.shots figure{margin:0}
+.shots img{width:100%;height:40mm;object-fit:cover;object-position:top;border-radius:4px;border:1px solid var(--line);display:block}
+.shots figcaption{font-size:10px;margin-top:3px;font-weight:500}
+.shots em{font-style:normal;background:var(--ochre-d);color:#fff;font-size:8.5px;padding:1px 6px;border-radius:99px;margin-inline-end:6px;font-weight:500}
+.bottom{margin-top:auto;background:var(--night);color:#e2d9c6;padding:6mm 14mm;display:flex;justify-content:space-between;align-items:center;gap:8mm;font-size:10.5px}
+.wa2{white-space:nowrap;text-align:end}
+.wa2 b{color:var(--ochre);font-size:15px;font-weight:600;margin-inline-start:6px}
+html[lang=ar] .hero h1{font-size:23px}
+</style></head><body>
+<article class="sheet">
+ <header class="top">
+  <div class="brand"><span class="mark">C</span><div><b>Creativity</b><small>حلول رقمية وإدارية للشركات</small></div></div>
+  <p class="wa"><span>تواصل معانا على واتساب</span><b class="num">+20 115 012 1267</b></p>
+ </header>
+ <section class="hero"><h1>نساعد الشركات في السودان تعرف مخزونها وكاشها وديونها، كل يوم.</h1><p>بدل الدفاتر والملفات المتفرّقة والأرقام الما بتتطابق، نجهّز ليك نظام واضح ولوحة يومية تشوف منها شركتك على حقيقتها، وموقع وملف تعريفي يورّي شغلك بشكل محترف.</p></section>
+ <div class="cols">
+  <section><h2>مشاكل بنحلّها</h2><ul class="probs"><li><strong>المخزون في الدفتر غير الموجود في المخزن</strong><span>وبتكتشف الفرق متأخر، بعد ما يضيع فيه مال.</span></li><li><strong>ما عارف عندك كم كاش اليوم</strong><span>البيع كاش وآجل وتحويلات بنكية، والصورة الكاملة ما بتظهر إلا آخر الشهر.</span></li><li><strong>ديون الزبائن بتطوّل</strong><span>مافي تذكير ولا ترتيب، والدين القديم بيتنسى.</span></li><li><strong>شركتك أقوى من صورتها</strong><span>الشركاء والموردين بيسألوا عن موقع أو ملف تعريفي، ومافي حاجة تورّيهم.</span></li></ul></section>
+  <section><h2>ماذا نقدّم</h2><ul class="servs"><li><strong>أنظمة المخزون والمبيعات والمصروفات</strong><span>نجهّز نظام مجرّب ومعروف (Odoo) حسب طريقة شغلك: فروع، مخازن، كاش وآجل، جنيه ودولار.</span></li><li><strong>لوحات متابعة وتقارير يومية</strong><span>صفحة واحدة فيها الكاش والمبيعات والمخزون والديون، لكل فرع.</span></li><li><strong>مواقع الشركات والملفات التعريفية</strong><span>بالعربي والإنجليزي، تشتغل كويس في الموبايل، وتعطي صورة محترفة.</span></li><li><strong>أدوات بسيطة تبدأ بيها</strong><span>قوالب جاهزة للمخزون والكاش، ونماذج رقمية بدل الورق.</span></li></ul></section>
+ </div>
+ <section class="how"><h2>كيف نشتغل معاك</h2><ol><li><b class="n">1</b><strong>مراجعة أولى مجانية</strong><span>نفهم طريقة شغلك ونراجع المخزون والكاش، ونقول ليك بصراحة وين المشكلة.</span></li><li><b class="n">2</b><strong>نبدأ صغار</strong><span>فرع واحد أو عملية واحدة أولاً، عشان تشوف النتيجة قبل ما تتوسّع.</span></li><li><b class="n">3</b><strong>تدريب ودعم بالعربي</strong><span>نجهّز النظام وندرّب فريقك، ونفضل معاك بعد التشغيل.</span></li></ol></section>
+ <section class="work"><div class="work-head"><h2>شوف شغلنا قبل ما تقرّر</h2><p>نماذج تجريبية بأسماء وأرقام وهمية. اطلب الرابط ونورّيك ليها مباشرة.</p></div>
+  <div class="shots">
+   <figure><img src="thumb-dash.jpg" alt=""><figcaption><em>نموذج تجريبي</em>لوحة الشركة اليومية + نظام المخزون والمبيعات</figcaption></figure>
+   <figure><img src="thumb-site.jpg" alt=""><figcaption><em>نموذج تجريبي</em>موقع شركة استيراد وتجارة (عربي وإنجليزي)</figcaption></figure>
+  </div></section>
+ <footer class="bottom"><p>مافي باقات ثابتة: بنتفق معاك على الشغل والتكلفة بعد ما نفهم احتياجك.</p><p class="wa2"><span>تواصل معانا على واتساب</span> <b class="num">+20 115 012 1267</b></p></footer>
+</article></body></html>
