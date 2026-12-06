@@ -1,0 +1,296 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><title>Creativity — Services for companies</title><style>@font-face{font-family:"Plex Arabic";src:url(../creativity-profile/fonts/ibm-plex-sans-arabic-arabic-300-normal.woff2);font-weight:300}
+@font-face{font-family:"Plex Arabic";src:url(../creativity-profile/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2);font-weight:500}
+@font-face{font-family:"Plex Arabic";src:url(../creativity-profile/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2);font-weight:700}
+@font-face{font-family:"Plex Latin";src:url(../creativity-profile/fonts/ibm-plex-sans-arabic-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:"Plex Latin";src:url(../creativity-profile/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:"Plex Latin";src:url(../creativity-profile/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:"Fraunces";src:url(../creativity-profile/fonts/fraunces-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:"Fraunces";src:url(../creativity-profile/fonts/fraunces-latin-600-normal.woff2);font-weight:600}
+@page{size:A4;margin:0}
+:root{--night:#0d1b1d;--night2:#16292b;--ink:#152022;--muted:#56605d;--ochre:#e09a4f;--ochre-d:#97500f;--sand:#efe6d3;--line:#dccfb4;--paper:#fbf8f1;--cream:#e2d9c6}
+*{box-sizing:border-box}
+html,body{margin:0;background:#777}
+body{font-family:"Plex Latin","Plex Arabic",sans-serif;font-weight:300;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:11px}
+html[lang=ar] body{font-family:"Plex Arabic","Plex Latin",sans-serif}
+h1,h2,h3,p{margin:0}
+ul,ol{list-style:none;margin:0;padding:0}
+strong{font-weight:700}
+.num{font-family:"Fraunces",serif;direction:ltr;unicode-bidi:isolate;font-feature-settings:"lnum"}
+.page{width:210mm;height:297mm;margin:0 auto 8mm;background:var(--paper);position:relative;overflow:hidden;padding:16mm 16mm 22mm;display:flex;flex-direction:column;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+@media print{.page{margin:0}}
+.kicker{font-size:11px;font-weight:700;color:var(--ochre-d);margin-bottom:3mm}
+html[lang=en] .kicker{text-transform:uppercase;letter-spacing:.12em;font-size:9.5px}
+.ph{font-size:30px;line-height:1.3;font-weight:700;max-width:165mm}
+html[lang=en] .ph,html[lang=en] h2{font-family:"Fraunces",serif;font-weight:600;letter-spacing:-.01em;line-height:1.12}
+.lede{font-size:13px;line-height:1.8;color:var(--muted);margin-top:4mm;max-width:160mm}
+html[lang=en] .lede{line-height:1.55}
+h3{font-size:12.5px;font-weight:700;color:var(--ochre-d);margin-bottom:3mm}
+html[lang=en] h3{text-transform:uppercase;letter-spacing:.1em;font-size:9.5px}
+.pf{position:absolute;inset-inline:16mm;bottom:9mm;display:flex;justify-content:space-between;font-size:9px;color:var(--muted);border-top:1px solid var(--line);padding-top:3mm}
+.pf b{font-family:"Fraunces",serif;font-weight:600;color:var(--ink)}
+.pf.dark{color:#9fa7a2;border-color:#2b3d3f}.pf.dark b{color:#fff}
+
+/* brand */
+.brand{display:flex;gap:10px;align-items:center}
+.mark{width:36px;height:36px;border-radius:8px;background:var(--ochre);color:var(--night);display:grid;place-items:center;font-family:"Fraunces",serif;font-weight:600;font-size:23px}
+.brand b{display:block;font-family:"Fraunces",serif;font-weight:600;font-size:23px;line-height:1.1}
+.brand small{display:block;color:var(--cream);font-size:10.5px;font-weight:500}
+
+/* 1 cover */
+.cover{background:var(--night);color:#fff;padding:0}
+.cover-img{position:absolute;inset:0 0 auto 0;height:150mm;background:url(img/cover-warehouse.jpg) center 35%/cover}
+.cover-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,27,29,.55) 0%,rgba(13,27,29,.2) 40%,rgba(13,27,29,.85) 82%,var(--night) 100%),linear-gradient(0deg,rgba(224,154,79,.18),rgba(224,154,79,.18));mix-blend-mode:normal}
+.cover-top{position:relative;display:flex;justify-content:space-between;align-items:center;padding:14mm 16mm 0}
+.cover-top .kicker{color:var(--ochre);margin:0}
+.cover-body{position:relative;margin-top:auto;padding:0 16mm}
+.cover h1{font-size:44px;line-height:1.25;font-weight:700;max-width:175mm}
+.cover h1 span{display:block;color:var(--ochre)}
+html[lang=en] .cover h1{font-family:"Fraunces",serif;font-weight:600;font-size:46px;line-height:1.04;letter-spacing:-.02em}
+.cover .lede{color:var(--cream);font-size:14px;max-width:150mm;margin-top:6mm}
+.cover-list{margin-top:10mm;border-top:1px solid #2f4446}
+.cover-list li{display:flex;gap:6mm;align-items:baseline;padding:2.6mm 0;border-bottom:1px solid #2f4446;font-size:13px;font-weight:500}
+.cover-list .num{color:var(--ochre);font-weight:300;font-size:15px;min-width:9mm}
+.cover-foot{position:relative;display:flex;justify-content:space-between;align-items:flex-end;padding:9mm 16mm 13mm}
+.cities{font-size:11px;color:#9fa7a2;font-weight:500}
+.wa{text-align:end;line-height:1.35}
+.wa span{display:block;font-size:10.5px;color:var(--cream)}
+.wa b{font-size:20px;font-weight:600;color:#fff}
+
+/* 2 problems */
+.probs{display:grid;grid-template-columns:1fr 1fr;gap:0 10mm;margin-top:10mm;border-top:2px solid var(--ink)}
+.probs li{padding:8.5mm 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:11mm 1fr;grid-template-rows:auto auto;column-gap:2mm}
+.probs .num{grid-row:span 2;font-size:22px;font-weight:300;color:var(--ochre-d);line-height:1.1}
+.probs strong{font-size:14.5px;line-height:1.45}
+.probs span{color:var(--muted);font-size:12px;line-height:1.7;margin-top:1mm}
+html[lang=en] .probs span{line-height:1.5}
+.inds{margin-top:auto;background:var(--sand);border-radius:6px;padding:7mm}
+.inds ul{display:flex;flex-wrap:wrap;gap:2.5mm}
+.inds li{background:var(--paper);border:1px solid var(--line);border-radius:99px;padding:1.6mm 4mm;font-size:11px;font-weight:500}
+
+/* 3 overview */
+.over{margin-top:9mm;border-top:2px solid var(--ink)}
+.over li{display:grid;grid-template-columns:16mm 1fr 44mm;gap:5mm;align-items:start;padding:7.5mm 0;border-bottom:1px solid var(--line)}
+.over .num{font-size:30px;font-weight:300;color:var(--ochre-d);line-height:1}
+.over strong{display:block;font-size:16px;line-height:1.4}
+.over span{display:block;color:var(--muted);font-size:12.5px;line-height:1.7;margin-top:1mm}
+html[lang=en] .over span{line-height:1.5}
+.over em{font-style:normal;font-size:10px;font-weight:500;background:var(--sand);border:1px solid var(--line);border-radius:4px;padding:1.5mm 2.5mm;text-align:center;align-self:center}
+.custom{margin-top:auto;background:var(--night);color:var(--cream);padding:7mm;border-radius:6px;border-inline-start:4px solid var(--ochre)}
+.custom h3{color:var(--ochre)}
+.custom p{font-size:11.5px;line-height:1.75}
+
+/* service pages */
+.svc-head{display:flex;gap:6mm;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:4mm}
+.big{font-size:64px;font-weight:300;color:var(--ochre-d);line-height:.85}
+.kind{display:inline-block;font-size:10px;font-weight:500;background:var(--sand);border:1px solid var(--line);border-radius:4px;padding:1mm 2.5mm;margin-bottom:2.5mm}
+.svc-head h2{font-size:26px;line-height:1.3;font-weight:700}
+html[lang=en] .svc-head h2{font-size:28px}
+.svc .lede{font-size:12.5px}
+.shot{margin:6mm 0 0;position:relative}
+.shot .frame{height:5mm;background:#d8ccb3;border-radius:5px 5px 0 0;display:flex;gap:1.3mm;align-items:center;padding:0 2.5mm;direction:ltr}
+.shot .frame i{width:1.6mm;height:1.6mm;border-radius:50%;background:#fbf8f1;opacity:.8}
+.shot img{display:block;width:100%;height:92mm;object-fit:cover;object-position:top;border:1px solid #d8ccb3;border-top:0;border-radius:0 0 5px 5px}
+.shot figcaption{font-size:10px;margin-top:2mm;color:var(--muted);font-weight:500}
+.shot em{font-style:normal;background:var(--ochre-d);color:#fff;font-size:8.5px;padding:.4mm 2.2mm;border-radius:99px;margin-inline-end:2mm}
+.pair{display:grid;grid-template-columns:1fr 44mm;gap:5mm;align-items:start}
+.pair .phone .frame{display:none}
+.pair .phone img{height:auto;border:5px solid var(--night);border-radius:7mm;object-position:top}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10mm;margin-top:7mm}
+.ticks li,.dots li{position:relative;padding-inline-start:6.5mm;font-size:12.5px;line-height:1.6;margin-bottom:2.6mm}
+html[lang=en] .ticks li,html[lang=en] .dots li{line-height:1.45}
+.ticks li::before{content:"";position:absolute;inset-inline-start:0;top:1.3mm;width:3.6mm;height:3.6mm;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3L13 4.5' fill='none' stroke='%2397500f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.dots li::before{content:"";position:absolute;inset-inline-start:.5mm;top:2.1mm;width:2mm;height:2mm;border-radius:50%;background:var(--ochre)}
+.meta{margin-top:auto;display:grid;grid-template-columns:1fr 1.25fr;gap:5mm}
+.meta>div{padding:5mm;border-radius:6px;font-size:11px;line-height:1.7}
+html[lang=en] .meta>div{line-height:1.5}
+.fit{background:var(--sand)}
+.note{background:var(--night);color:var(--cream)}
+.note h3{color:var(--ochre)}
+
+/* 7 start here */
+.hc{background:var(--night);color:#fff;margin:-16mm -16mm 0;padding:16mm 16mm 11mm}
+.hc .kicker{color:var(--ochre)}
+.hc .lede{color:var(--cream)}
+.hsteps{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-top:8mm;border-top:1px solid #2f4446;padding-top:5mm}
+.hsteps .num,.wsteps .num{display:block;font-size:30px;font-weight:300;color:var(--ochre);line-height:1;margin-bottom:2mm}
+.hsteps strong{display:block;font-size:13px}
+.hsteps span{display:block;color:var(--cream);font-size:11px;line-height:1.65;margin-top:1mm}
+.free{margin-top:7mm;display:inline-block;background:var(--ochre);color:var(--night);font-weight:700;font-size:12px;padding:2.5mm 5mm;border-radius:99px}
+.tpl{margin-top:10mm}
+.tpl-t{display:flex;gap:6mm;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:4mm;margin-bottom:4mm}
+.tpl-t h2{font-size:22px;line-height:1.3;font-weight:700}
+.tpl>p{font-size:12px;color:var(--muted);margin-bottom:4mm}
+.cols2{display:grid;grid-template-columns:1fr 1fr;column-gap:10mm}
+.small-start{margin-top:auto;background:var(--sand);border-radius:6px;padding:7mm;border-inline-start:4px solid var(--ochre-d)}
+.small-start p{font-size:13px;line-height:1.7}
+
+/* 8 how + contact */
+.end-p{padding-bottom:0}
+.wsteps{display:grid;grid-template-columns:repeat(5,1fr);gap:4mm;border-top:2px solid var(--ink);padding-top:4mm}
+.wsteps .num{color:var(--ochre-d)}
+.wsteps strong{display:block;font-size:13px}
+.wsteps span{display:block;color:var(--muted);font-size:10.5px;line-height:1.6;margin-top:1mm}
+.promise{margin-top:8mm}
+.promise ul{display:grid;grid-template-columns:1fr 1fr;gap:3mm 8mm}
+.promise li{font-size:11.5px;line-height:1.65;padding-inline-start:4mm;border-inline-start:2px solid var(--ochre)}
+.see{margin-top:8mm;background:var(--sand);border-radius:6px;padding:6mm}
+.see>p{font-size:11px;color:var(--muted);margin-top:-1mm}
+.qrs{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:4mm}
+.q{display:flex;gap:4mm;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:3.5mm}
+.q .qr{width:22mm;height:22mm;flex:none}
+.qr svg{width:100%;height:100%;display:block}
+.q em{font-style:normal;background:var(--ochre-d);color:#fff;font-size:8.5px;padding:.4mm 2.2mm;border-radius:99px}
+.q strong{display:block;font-size:11.5px;line-height:1.45;margin-top:1.5mm}
+.link{display:block;font-size:10px;color:var(--ochre-d);margin-top:.5mm;font-weight:600}
+html[dir=rtl] .link{text-align:right}
+.contact{margin:auto -16mm 0;background:var(--night);color:#fff;padding:10mm 16mm 22mm;display:flex;justify-content:space-between;align-items:center;gap:10mm}
+.contact h2{font-size:24px;line-height:1.3;font-weight:700}
+.contact>div>p{color:var(--cream);font-size:12px;margin-top:2mm}
+.contact .wa{text-align:start;margin-top:5mm}
+.contact .wa b{font-size:24px;color:var(--ochre)}
+.contact .wa .link{color:#9fa7a2}
+.big-qr{width:34mm;flex:none;background:#fbf8f1;padding:3mm;border-radius:5px;text-align:center}
+.big-qr small{display:block;color:var(--night);font-size:9px;font-weight:700;margin-top:1.5mm}
+
+/* added: insight, mock sheet, faq */
+.insight{margin-top:10mm;border-inline-start:5px solid var(--ochre);padding:2mm 0;padding-inline-start:7mm}
+.insight p{font-size:19px;line-height:1.55;font-weight:700}
+html[lang=en] .insight p{font-family:"Fraunces",serif;font-weight:600;font-size:20px;line-height:1.3}
+.inds{margin-top:auto}
+.sheetmock{margin-top:5mm;border:1px solid var(--line);border-radius:5px;overflow:hidden;font-size:10.5px;background:#fff}
+.sheetmock .bar{background:#1f6f4a;color:#fff;font-weight:500;padding:1.8mm 3mm;display:flex;justify-content:space-between;font-size:10px}
+.sheetmock table{width:100%;border-collapse:collapse}
+.sheetmock th{background:#eef3ef;font-weight:700;text-align:start;padding:1.8mm 3mm;border-bottom:1px solid #cfdcd3;font-size:10px}
+.sheetmock td{padding:1.7mm 3mm;border-bottom:1px solid #edf0ed}
+.sheetmock td.n{font-family:"Fraunces",serif;font-feature-settings:"lnum";direction:ltr;text-align:end}
+html[dir=rtl] .sheetmock td.n{text-align:left}
+.sheetmock .low{background:#fbe3d2;color:var(--ochre-d);font-weight:700;border-radius:99px;padding:.3mm 2mm;font-size:9px;font-family:"Plex Arabic","Plex Latin",sans-serif}
+.faq{margin-top:8mm}
+.faq dl{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm;margin:0}
+.faq dt{font-weight:700;font-size:12px;margin-bottom:1mm}
+.faq dd{margin:0 0 0;font-size:11px;line-height:1.65;color:var(--muted)}
+.faq div{border-top:1px solid var(--line);padding-top:2.5mm}
+.see{margin-top:7mm}
+html[dir=rtl] .shot img{object-position:top right}
+</style></head><body><section class="page cover">
+ <div class="cover-img"></div>
+ <header class="cover-top">
+  <div class="brand"><span class="mark">C</span><div><b>Creativity</b><small>Digital &amp; business solutions for companies</small></div></div>
+  <p class="kicker">Services guide · 2026</p>
+ </header>
+ <div class="cover-body">
+  <h1>Your company is bigger than a notebook.<span>Run it on a system.</span></h1>
+  <p class="lede">We help companies in Sudan control their stock, sales, expenses and cash, and present themselves professionally to customers and partners.</p>
+  <ol class="cover-list"><li><b class="num">01</b>Stock, sales &amp; expenses system</li><li><b class="num">02</b>Financial management &amp; dashboard</li><li><b class="num">03</b>Company website &amp; profile</li><li><b class="num">04</b>Stock &amp; cash starter template</li><li><b class="num">05</b>Free stock &amp; cash health check</li></ol>
+ </div>
+ <footer class="cover-foot">
+  <p class="cities">Khartoum · Port Sudan · Atbara</p>
+  <p class="wa"><span>Message us on WhatsApp</span><b class="num">+20 115 012 1267</b></p>
+ </footer>
+</section>
+<section class="page probs-p">
+ <p class="kicker">Before we talk about our services</p>
+ <h2 class="ph">Does any of this sound like your company?</h2>
+ <p class="lede">We don&#x27;t start with software. We start with the real problem in your operations, then find the solution that fits it.</p>
+ <ol class="probs"><li><b class="num">01</b><strong>The stock book doesn&#x27;t match the warehouse</strong><span>And the gap shows up late, after the money is gone.</span></li><li><b class="num">02</b><strong>You don&#x27;t know today&#x27;s cash</strong><span>Cash sales, credit and bank transfers mix, and the full picture only appears at month end.</span></li><li><b class="num">03</b><strong>Customer debts drag on</strong><span>No order, no reminders, and old debts get forgotten.</span></li><li><b class="num">04</b><strong>Every branch works on its own</strong><span>Each warehouse has its own file, and the whole company is hard to see in one place.</span></li><li><b class="num">05</b><strong>SDG and USD are mixed up</strong><span>You buy in dollars and sell in pounds, and the real profit is unclear.</span></li><li><b class="num">06</b><strong>Your company is stronger than its image</strong><span>Partners and suppliers ask for a website or profile, and there is nothing to show.</span></li></ol>
+ <div class="insight"><p>The goal is simple: know your company&#x27;s real position every day, not only at month end.</p></div>
+ <div class="inds"><h3>We work with</h3><ul><li>Import &amp; export</li><li>Trading &amp; distribution</li><li>Factories</li><li>Agricultural companies</li><li>Private hospitals &amp; clinics</li><li>Private &amp; international schools</li><li>NGOs &amp; organisations</li><li>Construction</li><li>Logistics &amp; transport</li><li>Multi-branch companies</li></ul></div>
+ <footer class="pf"><span><b>Creativity</b> · Services for companies</span><span class="num">02 / 08</span></footer>
+</section>
+<section class="page over-p">
+ <p class="kicker">What we do</p>
+ <h2 class="ph">Five services, each solving one clear problem</h2>
+ <p class="lede">You can start with just one. We will tell you honestly which one helps you first.</p>
+ <ol class="over"><li><b class="num">01</b><div><strong>Stock, sales &amp; expenses system</strong><span>We set up Odoo around how you work: branches, warehouses, cash and credit, SDG and USD.</span></div><em>Proven system, set up for you</em></li><li><b class="num">02</b><div><strong>Financial management &amp; dashboard</strong><span>Income and expenses, cash flow, receivables and payables, and clear management reports.</span></div><em>Proven system + custom dashboards</em></li><li><b class="num">03</b><div><strong>Company website &amp; profile</strong><span>Arabic and English website, company profile and marketing material that present your work professionally.</span></div><em>Designed for your company</em></li><li><b class="num">04</b><div><strong>Stock &amp; cash starter template</strong><span>A ready Excel / Google Sheets file for small firms. Start using it today.</span></div><em>Ready to use</em></li><li><b class="num">05</b><div><strong>Free stock &amp; cash health check</strong><span>A first review of how you work. We tell you honestly where the problem is and what fits.</span></div><em>Free, no commitment</em></li></ol>
+ <aside class="custom"><h3>Custom dashboards and integrations</h3><p>If you already have a system and want a special dashboard, or two systems connected, we study the request first and agree it with you. We don&#x27;t promise anything before we confirm it is possible.</p></aside>
+ <footer class="pf"><span><b>Creativity</b> · Services for companies</span><span class="num">03 / 08</span></footer>
+</section>
+<section class="page svc">
+ <header class="svc-head">
+  <b class="big num">01</b>
+  <div><p class="kind">Type: Proven system, set up for you</p><h2>Stock, sales &amp; expenses system</h2></div>
+ </header>
+ <p class="lede">We set up Odoo, a well-known business management system used by many companies worldwide, and fit it to the way you work instead of changing your work to fit the software.</p>
+ <figure class="shot"><div class="frame"><i></i><i></i><i></i></div><img src="img/dash-stock-en.jpg" alt=""><figcaption><em>Demo</em>Stock screen in our demo: every item in every branch</figcaption></figure>
+ <div class="two">
+  <div><h3>What we do</h3><ul class="ticks"><li>Learn how you work: warehouses, branches, buying and selling</li><li>Set up items, units, prices and warehouses</li><li>Turn on cash and credit sales, and supplier purchasing</li><li>Set up currencies: Sudanese pound and US dollar</li><li>Load your basic data with you and check it</li><li>Train your team in Arabic and stay with you after go-live</li></ul></div>
+  <div><h3>What you get</h3><ul class="dots"><li>Stock of every item in every warehouse and branch</li><li>Alerts when an item is running low</li><li>Goods movement: in, out and transfers between branches</li><li>Organised sales and purchase invoices</li><li>Expenses recorded and categorised</li></ul></div>
+ </div>
+ <div class="meta">
+  <div class="fit"><h3>Good for</h3><p>Import, trading and distribution companies, factories, and any company with more than one warehouse or branch.</p></div>
+  <div class="note"><h3>Worth knowing</h3><p>We agree with you whether the system runs online or on a machine inside your company, depending on your internet and power situation. If Odoo itself requires a subscription, we tell you before you start.</p></div>
+ </div>
+ <footer class="pf"><span><b>Creativity</b> · Services for companies</span><span class="num">04 / 08</span></footer>
+</section>
+<section class="page svc">
+ <header class="svc-head">
+  <b class="big num">02</b>
+  <div><p class="kind">Type: Proven system + custom dashboards</p><h2>Financial management &amp; daily dashboard</h2></div>
+ </header>
+ <p class="lede">So you know your company&#x27;s real position every day, not only at month end: cash on hand, sales, stock and debts.</p>
+ <figure class="shot"><div class="frame"><i></i><i></i><i></i></div><img src="img/dash-dashboard-en.jpg" alt=""><figcaption><em>Demo</em>Daily company dashboard in our demo: cash, sales, debts and alerts</figcaption></figure>
+ <div class="two">
+  <div><h3>What we do</h3><ul class="ticks"><li>Set up clear recording of income and expenses</li><li>Track cash movement in the safe and the bank</li><li>Organise receivables from customers and payables to suppliers</li><li>Prepare monthly management reports</li><li>Build a one-page daily dashboard</li></ul></div>
+  <div><h3>What you get</h3><ul class="dots"><li>Cash available right now</li><li>Who owes you, how much, and since when</li><li>Sales today and this week, by branch</li><li>Income and expense reports</li><li>Figures in SDG and USD</li></ul></div>
+ </div>
+ <div class="meta">
+  <div class="fit"><h3>Good for</h3><p>General managers and finance teams in any company that wants to see its numbers clearly.</p></div>
+  <div class="note"><h3>Worth knowing</h3><p>Reports are set up around how your company works. If you have specific tax or audit requirements, we review them with you before go-live.</p></div>
+ </div>
+ <footer class="pf"><span><b>Creativity</b> · Services for companies</span><span class="num">05 / 08</span></footer>
+</section>
+<section class="page svc">
+ <header class="svc-head">
+  <b class="big num">03</b>
+  <div><p class="kind">Type: Designed for your company</p><h2>Company website &amp; profile</h2></div>
+ </header>
+ <p class="lede">When a partner, supplier or organisation looks you up, they find a professional image that shows the real size of your work.</p>
+ <div class="pair"><figure class="shot"><div class="frame"><i></i><i></i><i></i></div><img src="img/site-en.jpg" alt=""><figcaption><em>Demo</em>Demo website for an import &amp; trading company (desktop)</figcaption></figure><figure class="shot phone"><div class="frame"><i></i><i></i><i></i></div><img src="img/site-phone-en.jpg" alt=""><figcaption><em>Demo</em>The same site on a phone</figcaption></figure></div>
+ <div class="two">
+  <div><h3>What we do</h3><ul class="ticks"><li>Company website in Arabic and English</li><li>Company profile (PDF) ready to send and print</li><li>Marketing material: offers, posts and social media designs</li><li>Digital forms instead of paper: requests, enquiries, registration</li></ul></div>
+  <div><h3>What you get</h3><ul class="dots"><li>A website that works well on phones</li><li>Pages for your services, branches and contact</li><li>A profile in your company&#x27;s own identity</li></ul></div>
+ </div>
+ <div class="meta">
+  <div class="fit"><h3>Good for</h3><p>Any company dealing with partners, suppliers and organisations, or bidding for tenders and contracts.</p></div>
+  <div class="note"><h3>Worth knowing</h3><p>Photos and information come from your company. We never write figures or achievements you can&#x27;t back up.</p></div>
+ </div>
+ <footer class="pf"><span><b>Creativity</b> · Services for companies</span><span class="num">06 / 08</span></footer>
+</section>
+<section class="page start-p">
+ <div class="hc">
+  <p class="kicker">Start here · <span class="num">05</span></p>
+  <h2 class="ph">Stock &amp; cash health check, free</h2>
+  <p class="lede">A session where we learn how you work and review your stock, cash and debts with you. At the end we tell you honestly where the problem is, and whether you need a system at all.</p>
+  <ol class="hsteps"><li><b class="num">1</b><strong>We listen</strong><span>How you buy and sell, how many warehouses and branches, and what bothers you.</span></li><li><b class="num">2</b><strong>We review with you</strong><span>A sample of your stock, cash and debts, as much as you are comfortable sharing.</span></li><li><b class="num">3</b><strong>We tell you honestly</strong><span>Written notes: where the problem is, and the right first step.</span></li></ol>
+  <p class="free">Free, with no commitment. Your information stays confidential.</p>
+ </div>
+ <div class="tpl">
+  <div class="tpl-t"><b class="big num">04</b><div><p class="kind">Type: Ready to use</p><h2>Stock &amp; cash starter template</h2></div></div>
+  <p>If your company is small or not ready for a full system yet, start with one organised file:</p><ul class="ticks cols2"><li>Stock items, balances and reorder levels</li><li>Daily cash in and out</li><li>Customer debts and follow-up</li><li>Works in Excel or Google Sheets</li></ul>
+  <div class="sheetmock"><div class="bar"><span>What the template looks like</span><span>Sample data</span></div><table><tr><th>Item</th><th>Warehouse</th><th>Stock</th><th>Reorder at</th><th></th></tr><tr><td>Sugar 50 kg</td><td>Khartoum</td><td class="n">22</td><td class="n">60</td><td><span class=low>Low</span></td></tr><tr><td>Rice 25 kg</td><td>Port Sudan</td><td class="n">211</td><td class="n">80</td><td></td></tr><tr><td>Cooking oil 18 L</td><td>Atbara</td><td class="n">9</td><td class="n">28</td><td><span class=low>Low</span></td></tr><tr><td>Flour 50 kg</td><td>Khartoum</td><td class="n">174</td><td class="n">70</td><td></td></tr></table></div>
+ </div>
+ <div class="small-start"><h3>Then, we start small</h3><p>One branch or one process first, so you see the benefit for yourself before you expand.</p></div>
+ <footer class="pf"><span><b>Creativity</b> · Services for companies</span><span class="num">07 / 08</span></footer>
+</section>
+<section class="page end-p">
+ <p class="kicker">How we work with you</p>
+ <ol class="wsteps"><li><b class="num">1</b><strong>Understand</strong><span>A free review of how you work.</span></li><li><b class="num">2</b><strong>Propose</strong><span>One clear written solution, with an agreed cost.</span></li><li><b class="num">3</b><strong>Set up</strong><span>We configure the system and load the data with you.</span></li><li><b class="num">4</b><strong>Train</strong><span>Your team learns in Arabic, step by step.</span></li><li><b class="num">5</b><strong>Follow up</strong><span>We stay with you after go-live.</span></li></ol>
+ <div class="promise"><h3>Our promise</h3><ul><li>We don&#x27;t promise results we can&#x27;t stand behind.</li><li>We tell you upfront what is ready, what we configure, and what needs custom development.</li><li>No fixed packages: we agree the work and the cost after we understand your needs.</li><li>Your company&#x27;s information is confidential and never shared.</li></ul></div>
+ <div class="faq"><h3>Common questions</h3><dl><div><dt>Do I have to change how I work?</dt><dd>No. We fit the system to how you work, and only change what is actually causing a problem.</dd></div><div><dt>Where is my company&#x27;s data kept?</dt><dd>Online or on a machine inside your company. We agree on what suits you.</dd></div><div><dt>How much does it cost?</dt><dd>It depends on the size of the work. After the review we send a clear written offer, and you decide.</dd></div><div><dt>What if I already have a system?</dt><dd>We review it with you first. It may be enough and only need adjusting.</dd></div></dl></div>
+ <div class="see"><h3>See our work before you decide</h3><p>Demos with made-up names and numbers. Open them on your phone:</p>
+  <div class="qrs">
+   <div class="q"><div class="qr"><svg xmlns="http://www.w3.org/2000/svg" width="116" height="116" class="segno"><path transform="scale(4)" class="qrline" stroke="#0d1b1d" d="M0 0.5h7m1 0h1m2 0h4m2 0h2m3 0h7m-29 1h1m5 0h1m2 0h2m1 0h1m5 0h1m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m1 0h1m3 0h2m1 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h5m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h3m2 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h1m1 0h1m7 0h1m1 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h2m1 0h1m3 0h1m1 0h1m-19 1h1m1 0h1m3 0h2m1 0h1m6 0h1m2 0h2m2 0h1m2 0h1m1 0h1m-29 1h1m2 0h1m1 0h1m1 0h3m1 0h2m1 0h3m2 0h2m1 0h2m3 0h2m-26 1h5m5 0h3m1 0h1m1 0h1m4 0h3m1 0h1m-29 1h3m1 0h2m1 0h1m2 0h1m1 0h1m3 0h1m2 0h2m1 0h1m2 0h1m-26 1h3m1 0h3m3 0h7m3 0h4m4 0h1m-29 1h1m2 0h2m3 0h4m3 0h2m2 0h2m1 0h2m3 0h2m-23 1h1m1 0h1m1 0h6m1 0h1m1 0h2m2 0h2m3 0h1m-28 1h2m1 0h2m2 0h1m1 0h2m3 0h1m2 0h2m1 0h1m1 0h1m-23 1h3m1 0h5m1 0h1m1 0h4m2 0h2m1 0h2m4 0h1m-25 1h2m1 0h1m4 0h2m1 0h3m1 0h2m1 0h2m2 0h3m-29 1h3m1 0h1m1 0h1m1 0h2m1 0h2m2 0h3m1 0h2m1 0h1m1 0h2m2 0h1m-27 1h1m4 0h2m2 0h1m1 0h1m1 0h1m2 0h1m4 0h1m-24 1h2m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m4 0h6m1 0h1m-20 1h1m2 0h2m2 0h3m2 0h1m3 0h3m1 0h1m-29 1h7m1 0h2m1 0h5m4 0h1m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m3 0h3m1 0h1m1 0h1m1 0h3m3 0h1m2 0h2m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h4m1 0h8m2 0h1m-29 1h1m1 0h3m1 0h1m4 0h7m1 0h3m1 0h4m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h4m2 0h3m2 0h1m2 0h2m-29 1h1m5 0h1m2 0h1m2 0h5m2 0h2m2 0h3m-26 1h7m1 0h1m1 0h1m1 0h1m1 0h2m4 0h1m1 0h3m3 0h1"/></svg>
+</div><div><em>Demo</em><strong>Stock &amp; sales system with company dashboard</strong><span class="num link">sudan-dashboard-demo.vercel.app</span></div></div>
+   <div class="q"><div class="qr"><svg xmlns="http://www.w3.org/2000/svg" width="116" height="116" class="segno"><path transform="scale(4)" class="qrline" stroke="#0d1b1d" d="M0 0.5h7m5 0h2m3 0h1m4 0h7m-29 1h1m5 0h1m1 0h1m3 0h1m4 0h2m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h1m4 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m4 0h4m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h5m6 0h2m-21 1h1m5 0h1m1 0h2m1 0h2m2 0h1m1 0h1m3 0h2m2 0h3m-25 1h2m2 0h1m3 0h5m3 0h1m3 0h2m1 0h2m-28 1h1m5 0h1m1 0h1m2 0h5m6 0h3m-25 1h2m5 0h3m2 0h2m1 0h2m1 0h3m1 0h1m1 0h2m-22 1h1m1 0h1m2 0h1m1 0h1m1 0h1m2 0h1m3 0h4m4 0h1m-26 1h3m1 0h1m1 0h1m2 0h1m2 0h1m2 0h3m1 0h3m2 0h2m-29 1h4m2 0h1m1 0h2m5 0h1m4 0h1m1 0h1m1 0h3m-25 1h1m1 0h1m2 0h1m12 0h5m1 0h1m1 0h1m-29 1h1m3 0h4m2 0h1m1 0h1m4 0h3m5 0h2m-27 1h1m3 0h1m2 0h3m1 0h14m1 0h3m-29 1h2m1 0h1m2 0h2m1 0h1m5 0h1m3 0h2m1 0h1m1 0h2m2 0h1m-29 1h1m6 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h1m2 0h2m-25 1h1m1 0h2m1 0h8m1 0h2m1 0h1m2 0h5m1 0h3m-21 1h2m1 0h1m2 0h2m4 0h1m3 0h2m-26 1h7m2 0h1m1 0h2m2 0h3m1 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m3 0h2m2 0h2m2 0h3m3 0h1m2 0h1m-28 1h1m1 0h3m1 0h1m3 0h2m1 0h4m2 0h7m2 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m3 0h3m1 0h2m1 0h1m1 0h1m1 0h2m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m2 0h4m6 0h6m-28 1h1m5 0h1m2 0h1m2 0h2m1 0h2m5 0h2m1 0h2m1 0h1m-29 1h7m1 0h3m1 0h1m2 0h3m1 0h1m1 0h2m1 0h3"/></svg>
+</div><div><em>Demo</em><strong>Import &amp; trading company website</strong><span class="num link">sudan-trading-site.vercel.app</span></div></div>
+  </div>
+ </div>
+ <div class="contact">
+  <div><h2>Let&#x27;s start with the free health check</h2><p>Message us on WhatsApp with your company name and what you do.</p>
+   <p class="wa"><span>WhatsApp</span><b class="num">+20 115 012 1267</b><span class="num link">wa.me/201150121267</span></p></div>
+  <div class="qr big-qr"><svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" class="segno"><path transform="scale(4)" class="qrline" stroke="#0d1b1d" d="M0 0.5h7m2 0h1m1 0h1m2 0h1m3 0h7m-25 1h1m5 0h1m2 0h2m4 0h2m1 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h2m2 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m3 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m1 0h2m1 0h2m1 0h2m2 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h2m2 0h1m1 0h2m-16 1h1m1 0h5m6 0h1m1 0h2m1 0h5m-23 1h1m1 0h4m2 0h4m2 0h1m4 0h1m3 0h1m-23 1h1m1 0h2m1 0h2m2 0h1m4 0h1m2 0h4m1 0h2m-22 1h3m1 0h1m1 0h2m6 0h3m4 0h1m-24 1h2m3 0h2m1 0h5m1 0h2m1 0h3m1 0h3m-25 1h2m2 0h1m5 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m-24 1h1m2 0h2m1 0h1m2 0h1m5 0h3m1 0h3m1 0h2m-25 1h1m1 0h1m1 0h1m4 0h3m2 0h1m1 0h1m2 0h2m3 0h1m-25 1h1m5 0h1m1 0h1m4 0h1m2 0h5m1 0h1m-15 1h1m2 0h2m1 0h3m3 0h2m-22 1h7m2 0h1m2 0h2m2 0h1m1 0h1m1 0h1m1 0h3m-25 1h1m5 0h1m1 0h2m1 0h1m3 0h2m3 0h2m-22 1h1m1 0h3m1 0h1m1 0h2m3 0h1m1 0h6m1 0h1m-23 1h1m1 0h3m1 0h1m1 0h5m1 0h1m2 0h2m1 0h5m-25 1h1m1 0h3m1 0h1m1 0h2m2 0h1m8 0h2m1 0h1m-25 1h1m5 0h1m2 0h1m1 0h2m1 0h4m1 0h3m2 0h1m-25 1h7m1 0h1m1 0h1m2 0h1m3 0h8"/></svg>
+<small>Scan</small></div>
+ </div>
+ <footer class="pf dark"><span><b>Creativity</b> · Services for companies</span><span class="num">08 / 08</span></footer>
+</section></body></html>
